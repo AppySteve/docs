@@ -150,6 +150,22 @@
     {
       "source": "/your-ai-team/behind-the-scenes/organization-settings",
       "destination": "/your-ai-team/administration"
+    },
+    {
+      "source": "/your-ai-team/administration/profile",
+      "destination": "/your-ai-team/administration/settings"
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/your-ai-team/installation"
+    },
+    {
+      "source": "/builder/knowledge",
+      "destination": "/your-ai-team/agent-capabilities/knowledge"
+    },
+    {
+      "source": "/builder/behavior",
+      "destination": "/your-ai-team/agent-capabilities/behavior-and-instructions"
     }
   ]
 }
