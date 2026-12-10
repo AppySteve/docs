@@ -1,55 +1,25 @@
 ---
-title: "Profile & Settings"
-description: "Manage your personal profile, organization details, Violet's email access settings, and agent permissions."
+title: "Settings"
+description: "Manage your profile, organization details, email access, and permissions — all in one place."
 icon: "circle-user"
 ---
 
-Your profile and account settings live in a modal accessible from your avatar at the bottom-left of the navigation. There are four tabs: **Profile**, **Organization**, **Email**, and **Permissions**.
+Your account and organization settings live in a modal accessible from your avatar at the bottom-left of the navigation. Settings is split into four pages: **Profile**, **Organization**, **Email**, and **Permissions**.
 
-## Profile
+<CardGroup cols={2}>
+  <Card title="Profile" icon="id-badge" href="/your-ai-team/administration/settings/profile">
+    Your photo, name, email addresses, password, and connected sign-in accounts.
+  </Card>
 
-The Profile tab is where you manage your personal account information.
+  <Card title="Organization" icon="building" href="/your-ai-team/administration/settings/organization">
+    Your organization's name, logo, member count, and public URL.
+  </Card>
 
-**What you can update:**
+  <Card title="Email" icon="envelope" href="/your-ai-team/administration/settings/email">
+    Control who can reach Violet by email — admin-only.
+  </Card>
 
-- **Profile photo** — Click the photo to upload a new image.
-- **First and last name** — Edit directly in the fields and save.
-- **Email addresses** — Your primary email is shown with a `Primary` badge. Add additional addresses using the input field and **Add** button.
-- **Password** — Click **Set password** to create or update your login password.
-- **Connected accounts** — Link third-party sign-in providers (e.g., Google) for one-click login. If none are connected, this section reads "No connected accounts."
-
-## Organization
-
-The Organization tab shows your organization's name, logo, and member count, along with your public URL slug. Name and logo are admin-editable; the slug is admin-editable too.
-
-Looking to invite people or manage roles? That lives on its own page now — see [Members](/your-ai-team/administration/members).
-
-If you need to leave the organization entirely, the **Leave Organization** button is available at the bottom of this tab.
-
-## Email
-
-The Email tab controls who can reach Violet by email, and is visible only to organization admins.
-
-**Violet's Email Address** — every organization has a dedicated inbound address for Violet, shown here with a copy-to-clipboard button. Send a message to this address and Violet processes it as a task, the same way she would a message on any other channel.
-
-**Access control is an allowlist, not a blocklist.** Only mail from a sender on this list reaches Violet — everything else is rejected outright, not queued for review. If someone emails Violet and nothing happens, this is the first place to check.
-
-- **Allowed Domains** — any email from these domains is accepted (e.g., `company.com`). Add a domain and it covers every address at that domain.
-- **Allowed Email Addresses** — specific addresses that can email Violet, independent of domain.
-- **Blocked Email Addresses** — specific addresses to reject even when their domain is otherwise allowed. A block always overrides an allow, so you can permit a whole company domain and still exclude one address within it.
-
-<Note>
-  Only organization admins can view or change the Email tab's settings.
-</Note>
-
-## Permissions
-
-The Permissions tab controls which actions Violet can take on your organization's Knowledge library without asking you first. Each capability defaults to asking every time, so nothing changes automatically until you allow it.
-
-**What you can set, per capability:**
-
-- **Add files to Knowledge** — let Violet upload new files without confirming first.
-- **Edit files in Knowledge** — let Violet update existing files without confirming first.
-- **Delete files from Knowledge** — let Violet remove files without confirming first.
-
-Each capability has two states: **Ask** (Violet checks with you every time — the default) and **Allow always** (Violet acts without asking). Switch a capability to **Allow always** and Violet stops prompting for that action going forward; switch it back and she starts asking again.
+  <Card title="Permissions" icon="shield-check" href="/your-ai-team/administration/settings/permissions">
+    Decide what Violet can do on her own, across integrations, Knowledge, and your organization's tables.
+  </Card>
+</CardGroup>
