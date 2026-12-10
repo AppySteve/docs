@@ -25,7 +25,7 @@ Personal integrations (Your Integrations) are scoped to you — they're availabl
 Each row shows:
 
 - The tool's logo and name
-- **Connection status** — `Connected` (active) or `Pending` (authorization in progress)
+- **Connection status** — shown as a colored status dot with a tooltip: green **Connected**, gray **Not connected**, or red **Needs attention** when something's wrong. While authorization is still in progress, the row shows `Pending` instead.
 - For connected tools: who connected it and when (e.g., "Connected May 21, 2026 by brian@appy.ai")
 
 ## Team integrations
@@ -45,6 +45,10 @@ The dialog includes:
 - Integration-specific configuration fields and/or an **API Key** field, for integrations that don't use OAuth.
 - **Connect** and **Cancel**.
 
+<Note>
+  A few integrations — Microsoft's bundled connection and Google Workspace Bearer — skip the **Name** and **Team** choice above entirely. Each member gets exactly one, tied to the account they sign in to Appy.AI with, so it can't be renamed or made organization-wide. To share one of these with your whole team, or to add a second account, connect the regular (non-bundled) version of that integration instead.
+</Note>
+
 For OAuth integrations, clicking **Connect** opens an authorization popup. Once you approve access, the connection registers automatically and appears on this page.
 
 You can also ask Violet to connect something in chat — "Connect my Gmail account" or "Add our company's HubSpot CRM" both work, and she'll walk you through it.
@@ -54,11 +58,13 @@ You can also ask Violet to connect something in chat — "Connect my Gmail accou
 Click any integration card to open its connection detail page. What you see here depends on the type of connection:
 
 - **Communication channels** show a simpler detail page — just the connection status and a **Disconnect** button, admin-only.
-- **Service integrations** (everything else — your CRM, email, spreadsheets, and so on) show a fuller detail page: **Status** (Active, or a "Needs attention" alert if the connection has expired), **Scope** (Personal or Team), **Auth method**, who connected it and when, and an **Available actions** list — every action Violet can take through that connection, in a searchable list so you can quickly check whether a specific capability is available before asking for it.
+- **Service integrations** (everything else — your CRM, email, spreadsheets, and so on) show a fuller detail page: **Status** (Active, or a "Needs attention" alert if the connection has expired), **Scope** (Personal or Team), **Auth method**, who connected it and when, and an **Available actions** list — every action Violet can take through that connection, in a searchable list so you can quickly check whether a specific capability is available before asking for it. Google's actions are grouped into named, collapsible sections by app — Gmail, Calendar, Drive, Docs, Sheets, and more — so you can scan one app's permissions without wading through the rest; every other integration's actions show as one flat list.
+
+Each action can be set to **Always allow**, **Needs approval**, or **Blocked** — see [Permissions](/your-ai-team/administration/settings/permissions) for how these states work across integrations, Knowledge, and your organization's tables.
 
 ### Reconnecting an expired connection
 
-If a connection's authorization has expired, its card shows a **"Needs attention"** alert with a **Reconnect** button right on the detail page. Click it to run through the same authorization flow you used originally — once you approve access again, the connection returns to Active and any schedules or tasks that depend on it resume normally.
+If a connection's authorization has expired, its card shows a **"Needs attention"** alert with a **Reconnect** button right on the detail page. A banner on the page also tells you who's allowed to fix it: admins can reconnect team connections; personal connections can only be reconnected by the member who originally connected them. Click **Reconnect** to run through the same authorization flow you used originally — once you approve access again, the connection returns to Active and any schedules or tasks that depend on it resume normally.
 
 ### Removing a connection
 
