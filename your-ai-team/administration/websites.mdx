@@ -22,6 +22,20 @@ An agent publishes a site to your organization's public URL when a task calls fo
   A published website is not the same thing as an [artifact share link](/your-ai-team/administration/artifacts#sharing-a-file-publicly). A share link publishes a single document — a report, a spreadsheet — for anyone to view. A website is a full page or site your agents built and published in its own right. If your agent produced a document you want to share, look in [Artifacts](/your-ai-team/administration/artifacts); if it built you a page, it's here.
 </Note>
 
-<Note>
-  A new site is visible to your whole organization by default, and its creator manages it. Only a manager can change who can see or edit it, and removing anyone's access asks you to confirm first — see [Security & Trust](/security-and-trust).
-</Note>
+## Connecting a site to live data
+
+A site doesn't have to be a one-time snapshot. Ask Violet to wire a page to one of your databases — an org, agent, or process database — so it shows live data as it changes, or lets visitors submit new rows directly from the page, instead of content baked in at publish time.
+
+Each connected table is set to **read** or **read-and-write**: a read table keeps the page current as the underlying data changes; a write table lets visitors add, edit, or delete rows from the page itself.
+
+A write table only stays writable while the person who linked it still has edit access to that database. If their access changes — they leave the organization, lose edit rights on the process or agent it belongs to, or an org table permission changes under them — the table switches to **read-only**: visitors keep seeing the data, but can no longer change it, until someone with current edit access relinks it. An org Admin's own links are exempt from this as long as they remain an Admin.
+
+## Controlling access to a site
+
+A new site is visible to your whole organization by default, and its creator owns it.
+
+**Only the site's owner (or an org Admin) can change who has access to it.** An editor who isn't the owner can still edit or delete the site, but can't reassign who's allowed to see or use it — see [Security & Trust](/security-and-trust#moving-ownership-and-changing-access) for how this works across agents, processes, and sites.
+
+Changing the access list only prompts for confirmation when the change would take access away from someone who currently has it; adding people, or saving the list with nobody removed, applies immediately.
+
+Removing someone from your organization revokes their access to every private site immediately, in the same action — see [Members](/your-ai-team/administration/members). A page they had open stops working right away rather than continuing to load. Separately, when a site's own access list changes, a page already open for someone who still has access can briefly show stale data until it refreshes.
