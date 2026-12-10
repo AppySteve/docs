@@ -8,10 +8,10 @@ Every file an agent produces during a task — a report, a spreadsheet, a genera
 
 ## Browsing the library
 
-Artifacts opens to a grid of tiles, newest first. Each tile shows a preview, the file name, and which task produced it.
+Artifacts opens to a grid of tiles, newest first. Each tile shows a preview, a readable title generated from the file's name, and which task produced it. A file named `ccsc-partner-onboarding-v2.mp4` shows as "CCSC Partner Onboarding" — the on-screen label is friendlier, but the underlying file name and version suffix are unaffected and still drive downloads and versioning.
 
 - **Search** — Find a file by name from the search box at the top of the page.
-- **File type filter** — Narrow the grid to one of seven categories: All file types, Images, Video, Documents, Spreadsheets, Decks, or Code.
+- **File type filter** — Narrow the grid to one of six categories: All file types, Images, Video, Documents, Spreadsheets, or Decks.
 - **Creator filter (admins only)** — Admins can filter the library to files produced for a specific person. Members don't see this control — they're scoped to their own artifacts automatically, so a filter would have nothing to add.
 - **Infinite scroll** — Keep scrolling and more artifacts load in behind the scenes; there's no pagination to click through.
 
@@ -34,7 +34,9 @@ From here you can:
 
 ### Sharing a file publicly
 
-Click **Share** to generate a public link to that one document — anyone with the link can view it, no Appy login required.
+Click **Share** to generate a public link to that one document — anyone with the link can open and download it, no Appy login required, whatever the file type.
+
+The shared page itself previews images, video, audio, PDF, spreadsheets (.xlsx), Word documents (.docx), and PowerPoint decks (.pptx, shown as a download card) inline. Older formats — .doc, .xls, .ppt — show an "unsupported preview" state instead, but the **Download** button on that page still works regardless; the file is never actually inaccessible, only its inline preview is unavailable for those older formats.
 
 Once shared, the button becomes **Public**; click it to copy the link again or to click **Make private** and revoke access. Making a file private and sharing it again later reuses the same link, so you don't have to redistribute a new URL each time you toggle it.
 
