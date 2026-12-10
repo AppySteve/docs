@@ -1,0 +1,48 @@
+---
+title: "Permissions"
+description: "Decide what Violet can do on her own, without asking first — across integration actions, Knowledge, and your organization's tables."
+icon: "shield-check"
+---
+
+Every capability that changes or removes something defaults to asking first. Permissions is where you decide which of those capabilities Violet can carry out on her own, so you stop seeing a confirmation for the ones you already trust her with.
+
+## The three states
+
+Most capabilities carry three settings:
+
+- **Always allow** — Violet acts without asking.
+- **Needs approval** — Violet checks with you every time (the default).
+- **Blocked** — Violet can't do this at all, even if asked.
+
+Switch a capability to **Always allow** and Violet stops prompting for that specific action going forward; switch it back and she starts asking again. Nothing changes automatically — every capability starts at **Needs approval** until you say otherwise.
+
+<Note>
+  Knowledge capabilities (below) are the one exception: they offer only **Always allow** and **Needs approval**, with no **Blocked** option.
+</Note>
+
+## Integration actions
+
+Each connected integration has its own list of actions Violet can take — sending an email, updating a CRM record, posting a message — each with its own **Always allow** / **Needs approval** / **Blocked** setting. These are configured per integration, not here: open the integration's own detail page from [Integrations](/your-ai-team/administration/integrations) to set them.
+
+For example, you might set Gmail's "Send email" action to **Always allow** once you trust the drafts Violet sends, while leaving "Delete email" on **Needs approval**.
+
+## Knowledge
+
+These capabilities control what Violet can do to your organization's [Knowledge](/your-ai-team/agent-capabilities/knowledge) library without asking first, and are configured right here:
+
+- **Add files to Knowledge** — let Violet upload new files without confirming first.
+- **Edit files in Knowledge** — let Violet update existing files without confirming first.
+- **Delete files from Knowledge** — let Violet remove files without confirming first.
+
+Each of these offers **Always allow** or **Needs approval** only — there's no **Blocked** option for Knowledge capabilities.
+
+## Org tables
+
+These capabilities control what Violet can do to your organization's [databases](/your-ai-team/agent-capabilities/databases) without asking first, and are configured right here. Unlike Knowledge, every org table capability is a full three-state control:
+
+- **Create tables**
+- **Add columns**
+- **Change columns**
+- **Add rows**
+- **Change rows**
+- **Delete rows**
