@@ -1,0 +1,19 @@
+---
+title: "Email"
+description: "Control who can reach Violet by email, admin-only."
+icon: "envelope"
+---
+
+The Email page controls who can reach Violet by email, and is visible only to organization admins.
+
+**Violet's Email Address** — every organization has a dedicated inbound address for Violet, shown here with a copy-to-clipboard button. Send a message to this address and Violet processes it as a task, the same way she would a message on any other channel.
+
+**Access control is an allowlist, not a blocklist.** Only mail from a sender on this list reaches Violet — everything else is rejected outright, not queued for review. If someone emails Violet and nothing happens, this is the first place to check.
+
+- **Allowed Domains** — any email from these domains is accepted (e.g., `company.com`). Add a domain and it covers every address at that domain.
+- **Allowed Email Addresses** — specific addresses that can email Violet, independent of domain.
+- **Blocked Email Addresses** — specific addresses to reject even when their domain is otherwise allowed. A block always overrides an allow, so you can permit a whole company domain and still exclude one address within it.
+
+<Note>
+  Only organization admins can view or change the Email page's settings.
+</Note>
