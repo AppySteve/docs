@@ -20,6 +20,8 @@ Appy.AI installs in your Slack workspace as an app. Once it's there, message it 
 
 To connect, click **Add Slack** and authorize the app to access your workspace. Once connected, it's available to everyone in your organization.
 
+Violet can react to a message with a single emoji instead of, or alongside, a text reply — any named Slack emoji works. Her replies also default to showing no link preview, unless she decides the link itself is the point of the message.
+
 ## Microsoft Teams
 
 Appy.AI works inside Microsoft Teams as a custom app. Once installed, your team can message AI agents without leaving Teams: send a DM, or @mention an agent in a channel and it responds in the thread.
@@ -34,6 +36,8 @@ Setup requires a Microsoft global administrator to upload the app and grant perm
 
 Click **Add Telegram** and Violet appears in your regular Telegram chat list, no separate app to install, no admin setup required.
 
+Violet can react to a message with a single emoji instead of, or alongside, a text reply. Telegram limits reactions to its own standard set — 👍 ❤ 🔥 🎉 🙏 👌 👀 🤔 😁 💯 — rather than any emoji.
+
 ## iMessage and SMS
 
 Text Violet from your own phone number, the same way you'd text a contact, no app to install.
@@ -47,11 +51,27 @@ Text Violet from your own phone number, the same way you'd text a contact, no ap
 
 Once you've texted her, she's in your contacts like anyone else. If your phone can't receive iMessage, the same conversation continues over standard SMS or RCS automatically — you don't need to do anything differently.
 
+When Violet sends a file back over iMessage, images, video, audio, PDFs, plain text, CSV, and vCards go through natively, up to 10MB each and 5 files per message. Larger files, or other types like Word, Excel, JSON, and ZIP, arrive as a share link instead.
+
+### Group chats
+
+Add Violet to an iMessage group the same way you added her one-on-one — add the same number to the group chat. There's no separate flow for groups.
+
+Whoever texts first in the group becomes its owner for good: that person's organization is the one whose credits are used and whose tools and integrations run for the whole group, from then on.
+
+Everyone in the group sees every reply Violet sends — there's no private side-channel inside a group the way there is in a one-on-one thread, so say anything sensitive to Violet one-on-one instead.
+
+Violet can also see and address people in the group who aren't part of your organization, by name. They don't use credits, don't get their own tasks, and own nothing in the group — everything runs on the owner's account.
+
 ## Email
 
 Every agent — including Violet — has its own dedicated email address, so email works as a full channel alongside Slack, Teams, Telegram, and iMessage. Send a message to that address and the agent gets to work, using the email's subject, body, and attachments as the task.
 
-Email doesn't require a connection step here: find Violet's address and manage who's allowed to send to it under your avatar → **Settings** → **Email**. See [Profile & Settings](/your-ai-team/administration/settings#email) for the full setup, including the sender allowlist.
+Email doesn't require a connection step here: find Violet's address and manage who's allowed to send to it under your avatar → **Settings** → **Email**. See [Settings](/your-ai-team/administration/settings/email) for the full setup, including the sender allowlist.
+
+## Attachment limits
+
+Across every channel, Violet accepts images and files up to 30MB (or the model's own limit, if lower) and video up to 100MB. This now covers Teams, Telegram, iMessage, and email too, which previously had no limit at all.
 
 ## Managing your connections
 
