@@ -1,26 +1,27 @@
 ---
 title: "Integrations"
-description: "Connect your agents to the 2,000+ tools your business already uses — securely, with scoped permissions."
+description: "Connect your agents to a large and growing catalog of tools your business already uses — securely, with scoped permissions."
 ---
 
 Integrations let your agents work inside your existing stack — reading data, taking actions, and interacting with other platforms on your behalf. Connect once and your agents handle the rest.
 
-Connect with over 2,000 applications — including HubSpot, Slack, Salesforce, Google Docs, Google Calendar, Gmail, Google Drive, Google Sheets, Jira, GitHub, Linear, Shopify, Stripe, Intercom, and more. For each integration, your agents get access to specific actions: reading emails, creating calendar events, updating records, sending messages.
+Connect with a large and growing catalog of applications — including HubSpot, Slack, Salesforce, Google Docs, Google Calendar, Gmail, Google Drive, Google Sheets, Jira, GitHub, Linear, Shopify, Stripe, Intercom, and more. For each integration, your agents get access to specific actions: reading emails, creating calendar events, updating records, sending messages.
 
 When a task requires an integration, your agent walks you through connecting your account. Authorize the service once, and your agents can work with it from then on. Disconnect any integration at any time.
 
-Your agents never see or store your passwords. Each operates within defined, scoped permissions — no blanket access.
+Your agents never see or store your passwords. Each operates within defined, scoped permissions — no blanket access. Each integration's actions can be set to **Always allow**, **Needs approval**, or **Blocked** — see [Permissions](/your-ai-team/administration/settings/permissions) for the full model.
 
 ## Connecting a service that isn't in the catalog
 
-If a tool you use isn't in the 2,000+ app catalog, just tell Violet what you want to connect and what you need it to do. Violet researches the service's API and builds the connection herself — you never touch a specification, a schema, or any technical setup.
+If a tool you use isn't in the catalog, just tell Violet what you want to connect and what you need it to do. Violet researches the service's API and builds the connection herself — you never touch a specification, a schema, or any technical setup.
 
 Once she's built it, she sends you one link to authorize the service. From there it works like any other integration: your agent reads data, takes actions, and asks you to confirm the first time it does anything that changes data.
 
-Two ways this can go, depending on how the service exposes itself:
+Three ways this can go, depending on how the service exposes itself:
 
-- **API key or token.** Violet defines the connection from the service's API docs and sends you a secure page to enter your credentials. She never asks for a key, password, or account ID in chat.
-- **Sign in with your account (OAuth).** Some services — Day.ai is one — only expose their capabilities through a remote MCP server behind your own sign-in page. For these, you authorize by signing in on the service's own page, the same way you would connect any app; Violet never sees or holds a credential for it.
+- **API key or token.** Violet defines the connection from the service's API docs and sends you a secure page to enter your credentials. She never asks for a key, password, or account ID in chat. Some MCP-kind integrations use this same path — a single API key pasted on that secure page, sent as one request header on every call.
+- **HTTP Basic auth.** Some services — WordPress is a common example, using an Application Password — take a username and password pair instead. You enter both on the same secure page, and they're combined into one standard authorization header automatically; nobody encodes anything by hand.
+- **Sign in with your account (OAuth).** Some services — Day.ai is one — only expose their capabilities through a remote MCP server behind your own sign-in page. For these, you authorize by signing in on the service's own page, the same way you would connect any app; Violet never sees or holds a credential for it. Because that sign-in page isn't part of Appy and isn't guaranteed to redirect you back, Violet will ask you to **close that tab and come back to the conversation** once you've approved access there — just reply when you're done and she'll pick up from there.
 
 <Info>
   Tell Violet whether the connection should only read data or also make changes — she asks up front, and it shapes what the connection is allowed to do. Adding capability later is just asking again; the connection doesn't need to be rebuilt from scratch.
