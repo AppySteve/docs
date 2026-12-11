@@ -38,7 +38,7 @@
                 "group": "Agent Capabilities",
                 "pages": [
                   "your-ai-team/agent-capabilities",
-                  "your-ai-team/agent-capabilities/triggers",
+                  "your-ai-team/agent-capabilities/processes",
                   "your-ai-team/agent-capabilities/behavior-and-instructions",
                   "your-ai-team/agent-capabilities/knowledge",
                   "your-ai-team/agent-capabilities/integrations",
@@ -134,7 +134,11 @@
     },
     {
       "source": "/your-ai-team/behind-the-scenes/triggers",
-      "destination": "/your-ai-team/agent-capabilities/triggers"
+      "destination": "/your-ai-team/agent-capabilities/processes"
+    },
+    {
+      "source": "/your-ai-team/agent-capabilities/triggers",
+      "destination": "/your-ai-team/agent-capabilities/processes"
     },
     {
       "source": "/your-ai-team/behind-the-scenes/integrations",
