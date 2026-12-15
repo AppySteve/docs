@@ -29,11 +29,11 @@ Appy would rather stop an automation and tell you than let it run on bad data or
   <Accordion title="Auto-paused">
     The automation's last two runs in a row both failed. Rather than keep retrying — and keep failing — Appy stops it and flags it for you to look at.
 
-    This is usually a sign something upstream changed: a renamed column, a deleted record the automation expected, a permissions change. Check the recent runs on the [Schedules page](/your-ai-team/administration/schedules) to see what went wrong before asking Violet to resume it.
+    This is usually a sign something upstream changed: a renamed column, a deleted record the automation expected, a permissions change. Check the recent runs on the process's [Processes page](/your-ai-team/administration/processes) detail view to see what went wrong before asking Violet to resume it.
   </Accordion>
 </AccordionGroup>
 
-Both states are visible right on the [Schedules page](/your-ai-team/administration/schedules), next to the affected automation.
+Both states are visible right on that process's [Processes page](/your-ai-team/administration/processes) entry, next to the affected schedule.
 
 ## How you're notified
 
@@ -42,7 +42,7 @@ The moment an automation is paused, its owner is notified — by email, and by m
 ## How to fix it
 
 1. **Read the notification or the schedule's status** — it tells you which of the two states applies.
-2. **For "Needs reconnection":** ask Violet to reconnect the integration, or reconnect it yourself from the [Integrations page](/your-ai-team/administration/integrations). Once the connection is live again, ask Violet to resume the schedule.
-3. **For "Auto-paused":** check the recent runs on the Schedules page for the error, fix whatever caused it (often on the connected app's side), then ask Violet to resume the schedule.
+2. **For "Needs reconnection":** ask Violet to reconnect the integration, or reconnect it yourself from the [Connections page](/your-ai-team/administration/connections). Once the connection is live again, ask Violet to resume the schedule.
+3. **For "Auto-paused":** check the recent runs on the process's Runs tab for the error, fix whatever caused it (often on the connected app's side), then ask Violet to resume the schedule.
 
 Once resumed, the schedule picks back up on its original cadence — nothing else needs to be reconfigured.

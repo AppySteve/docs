@@ -1,0 +1,63 @@
+---
+title: "Connections"
+description: "Connect, manage, and reconnect the tools your agents use — personal or team-wide — and see exactly what each connection can do."
+icon: "plug"
+---
+
+The Connections page lists every tool connected to your account, who's connected to each one, and its status — and is where you add, manage, and remove connections.
+
+<Note>
+  For what connecting a tool lets your agents do, and how to request one that isn't in the catalog, see [Integrations](/your-ai-team/agent-capabilities/integrations) under Agent Capabilities. This page covers the console.
+</Note>
+
+## Browsing your connections
+
+Each row is one tool, with every member connected to it shown as a stack of avatars and a status dot: green **Connected**, gray **Not connected**, or red **Needs attention** when something's wrong.
+
+- **Search** — Find a tool by name.
+- **Filter by member** — Narrow the list to tools a specific person is connected to.
+
+Click any row to open that tool's connection detail page.
+
+<Note>
+  Communication channels — Slack, Teams, Telegram, and iMessage — aren't managed from this list. Connect or disconnect them from the "Talk to Violet in..." panel on the [Dashboard](/your-ai-team/administration/dashboard), or see [Connecting Violet](/your-ai-team/connecting-violet).
+</Note>
+
+## Connecting a new tool
+
+Click **Add connection** to open a panel with a search field. Find the tool you want and click it to open the Connect dialog.
+
+The dialog includes:
+
+- **Access** — Choose **Personal** or **Team**. Team is only selectable by admins.
+- **Name** — Required only when the chosen scope already has a connection to that same tool (placeholder "e.g. Marketing account"). This is how you run two connections to one tool — for example, a personal HubSpot login alongside the team's shared HubSpot account.
+- Tool-specific configuration fields and/or an **API Key** field, for tools that don't use OAuth.
+- **Connect** and **Cancel**.
+
+<Note>
+  A few connections — Microsoft's bundled connection and the Google Productivity bundle — skip the **Name** and **Team** choice above entirely. Each member gets exactly one, tied to the account they sign in to Appy.AI with, so it can't be renamed or made organization-wide. To share one of these with your whole team, or to add a second account, connect the regular (non-bundled) version of that tool instead.
+</Note>
+
+For OAuth connections, clicking **Connect** opens an authorization popup. Once you approve access, the connection registers automatically and appears on this page.
+
+You can also ask Violet to connect something in chat — "Connect my Gmail account" or "Add our company's HubSpot CRM" both work, and she'll walk you through it.
+
+## Managing a connection
+
+A tool's detail page shows its own **Connections** table — one row per person or team-wide connection to that tool — plus an **Available actions** list: every action Violet can take through that connection, in a searchable list so you can quickly check whether a specific capability is available before asking for it.
+
+Each action can be set to **Always allow**, **Needs approval**, or **Blocked** — see [Permissions](/your-ai-team/administration/settings/permissions) for how these states work across connections, Knowledge, and your organization's tables.
+
+If any connection on the page has a problem, a banner tells you who's allowed to fix it: admins can reconnect team connections; a personal connection can only be reconnected by the member who originally connected it.
+
+### Reconnecting an expired connection
+
+A connection that's no longer Active shows a **Reconnect** button on its row. Click it to run through the same authorization flow you used originally — once you approve access again, the connection returns to Active and any processes or tasks that depend on it resume normally.
+
+### Removing a connection
+
+Click **Remove** on a connection's row. A confirmation dialog warns that this permanently removes the connection and revokes access — for a team-wide connection, it warns this affects everyone on your team, not just you.
+
+<Tip>
+  Personal connections you make are only available for your own tasks. To make a tool available team-wide, choose **Team** as the access level when connecting it (admins only), or ask Violet to connect it as an organization-wide connection.
+</Tip>
