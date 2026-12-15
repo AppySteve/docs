@@ -54,15 +54,20 @@
                 "pages": [
                   "your-ai-team/administration",
                   "your-ai-team/administration/dashboard",
-                  "your-ai-team/administration/schedules",
+                  "your-ai-team/administration/processes",
                   "your-ai-team/administration/artifacts",
                   "your-ai-team/administration/websites",
-                  "your-ai-team/administration/integrations",
-                  "your-ai-team/administration/activity",
-                  "your-ai-team/administration/agents",
-                  "your-ai-team/administration/analytics",
-                  "your-ai-team/administration/members",
-                  "your-ai-team/administration/billing",
+                  "your-ai-team/administration/connections",
+                  {
+                    "group": "Workspace",
+                    "pages": [
+                      "your-ai-team/agent-capabilities/knowledge",
+                      "your-ai-team/administration/data",
+                      "your-ai-team/administration/members",
+                      "your-ai-team/administration/usage",
+                      "your-ai-team/administration/billing"
+                    ]
+                  },
                   {
                     "group": "Settings",
                     "pages": [
@@ -181,6 +186,18 @@
     {
       "source": "/builder/behavior",
       "destination": "/your-ai-team/agent-capabilities/behavior-and-instructions"
+    },
+    {
+      "source": "/your-ai-team/administration/schedules",
+      "destination": "/your-ai-team/administration/processes"
+    },
+    {
+      "source": "/your-ai-team/administration/integrations",
+      "destination": "/your-ai-team/administration/connections"
+    },
+    {
+      "source": "/your-ai-team/administration/analytics",
+      "destination": "/your-ai-team/administration/usage"
     }
   ]
 }
