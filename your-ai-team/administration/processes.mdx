@@ -1,0 +1,71 @@
+---
+title: "Processes"
+description: "Every repeatable job your agents run — on a schedule, on a trigger, or on demand — in one list, with each process's own run history and schedule settings."
+icon: "repeat"
+---
+
+Processes is where you see and manage every repeatable job your agents run. Schedules aren't a separate page — the cadence for a process lives in that process's own settings, alongside its delivery destination and preferences.
+
+<Note>
+  For what a process is and how to describe one to Violet, see [Processes](/your-ai-team/agent-capabilities/processes) under Agent Capabilities. This page covers the console: the list, the filters, and what's in a process's detail view.
+</Note>
+
+## Browsing your processes
+
+The Processes page opens to a list of every process on your account, newest first. Each row shows the process's name, a short description, and a switch to turn it on or off — only people with edit access on a process can toggle it.
+
+- **Search** — Find a process by name from the search box at the top of the page.
+- **Filter tabs** — **All**, **Owner** (processes you created), **User** (processes shared with you), and **Appy.AI** (processes that came pre-installed with your account), each with a running count.
+- **Create** — Opens a new conversation with Violet, pre-filled to describe the process you want her to set up.
+
+Click any process to open its detail view.
+
+## A process's detail view
+
+Each process has four tabs:
+
+- **Overview** — Total runs, how many of the last 30 days had at least one run, when the process was last updated, and who owns it.
+- **Runs** — The history of every time this process has run, so you can check what happened on a specific run without digging through the general activity feed.
+- **Data** — Any database tables this specific process stores data in. See [Data](/your-ai-team/administration/data) for the same kind of table view at the organization level.
+- **Settings** — The process's preferences, its schedule (or schedules, if it has more than one), and where it delivers results.
+
+## Schedules live in Settings
+
+A process that runs on a timer — rather than only on demand or when a connected app fires it — shows one schedule card per timed entrance in its Settings tab:
+
+- **Cadence** — Every day, weekdays, weekends, specific days of the week, monthly on a chosen day, or a custom cron expression, each with the time of day and timezone to run at.
+- **End date** — Optional. The schedule pauses itself automatically after this date.
+- **Custom delivery** — Override the process's default delivery destination for runs this specific schedule triggers.
+- **Active/Paused** — A switch next to each schedule turns it off without deleting it.
+
+### Why a schedule pauses itself
+
+Appy pauses a schedule automatically rather than let it keep failing quietly, and the schedule card tells you why:
+
+| Shown as | Meaning |
+| --- | --- |
+| **Paused** | You (or an admin) turned it off. |
+| **Paused after repeated failures** | The last several runs in a row failed, so Appy stopped retrying. |
+| **Paused — integration needs reconnect** | A tool this schedule depends on lost its authorization. |
+| **Paused — integration unavailable** | A tool this schedule depends on is temporarily unavailable. |
+| **Paused — credit limit reached** | Your organization is out of credits. |
+| **Paused due to inactivity** | The schedule hasn't been used in a while. |
+| **Ended** | The schedule's end date passed. |
+
+Reconnecting the integration, adding credits, or fixing whatever the Runs tab shows as the failure reason is usually all it takes — then flip the switch back on, or ask Violet to resume it.
+
+## Delivery
+
+Every process has a default delivery setting in its Settings tab: whether to send results automatically, to which channel and destination, and whether to send only when there's something to report or on every run. An individual schedule can override this default for its own runs.
+
+## Creating or modifying a process
+
+Tell Violet in chat what you want to automate and when — a cadence, a trigger in a connected app, or run-on-demand only:
+
+- "Send me a competitive intelligence update every Monday at 9 AM"
+- "When a new deal hits the 'Proposal Sent' stage in our CRM, have the right agent draft a follow-up email"
+- "Let me ask Scout to run our competitive check whenever I want, not just on Mondays"
+- "Pause the daily leads summary for the next two weeks"
+- "Change the Monday report to run on Fridays instead"
+
+Violet confirms the process and it appears on this page once live. You can also make most of these changes yourself from the process's Settings tab.
