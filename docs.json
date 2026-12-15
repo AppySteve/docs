@@ -61,7 +61,8 @@
                   {
                     "group": "Workspace",
                     "pages": [
-                      "your-ai-team/agent-capabilities/knowledge",
+                      "your-ai-team/administration/workspace",
+                      "your-ai-team/administration/knowledge",
                       "your-ai-team/administration/data",
                       "your-ai-team/administration/members",
                       "your-ai-team/administration/usage",
