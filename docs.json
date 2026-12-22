@@ -79,6 +79,7 @@
                     "pages": [
                       "your-ai-team/administration/settings",
                       "your-ai-team/administration/settings/profile",
+                      "your-ai-team/administration/settings/notifications",
                       "your-ai-team/administration/settings/email",
                       "your-ai-team/administration/settings/meetings"
                     ]
