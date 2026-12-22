@@ -54,6 +54,8 @@
                 "pages": [
                   "your-ai-team/administration",
                   "your-ai-team/administration/dashboard",
+                  "your-ai-team/administration/tasks",
+                  "your-ai-team/administration/meetings",
                   "your-ai-team/administration/processes",
                   "your-ai-team/administration/artifacts",
                   "your-ai-team/administration/websites",
