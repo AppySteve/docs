@@ -1,12 +1,16 @@
 ---
 title: "Workspace"
-description: "Your organization's shared resources — Knowledge, Data, Members, Usage, and Billing — all in one place."
+description: "Your organization's shared resources — Organization, Knowledge, Data, Members, Permissions, Usage, and Billing — all in one place."
 icon: "building"
 ---
 
-Workspace groups the resources that belong to your whole organization rather than to any one task: your shared file library, your database tables, your roster, your usage, and your subscription. It's accessible from your avatar at the bottom-left of the navigation, and the entry point there is admin-only.
+Workspace groups the resources that belong to your whole organization rather than to any one task: your organization's profile, your shared file library, your database tables, your roster, Violet's standing permissions, your usage, and your subscription. It's accessible from your avatar at the bottom-left of the navigation, and the entry point there is admin-only.
 
 <CardGroup cols={2}>
+  <Card title="Organization" icon="building" href="/your-ai-team/administration/organization">
+    Your organization's name, logo, member count, business URL, and public URL.
+  </Card>
+
   <Card title="Knowledge" icon="book-open" href="/your-ai-team/administration/knowledge">
     Upload, organize, edit, and delete the files in your shared reference library.
   </Card>
@@ -17,6 +21,10 @@ Workspace groups the resources that belong to your whole organization rather tha
 
   <Card title="Members" icon="user-group" href="/your-ai-team/administration/members">
     Introduce your team to Violet directly in Slack or Teams, and manage roles.
+  </Card>
+
+  <Card title="Permissions" icon="shield-check" href="/your-ai-team/administration/permissions">
+    Decide what Violet can do on her own, across integrations, Knowledge, and your organization's tables.
   </Card>
 
   <Card title="Usage" icon="chart-bar" href="/your-ai-team/administration/usage">
