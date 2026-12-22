@@ -62,9 +62,11 @@
                     "group": "Workspace",
                     "pages": [
                       "your-ai-team/administration/workspace",
+                      "your-ai-team/administration/organization",
                       "your-ai-team/administration/knowledge",
                       "your-ai-team/administration/data",
                       "your-ai-team/administration/members",
+                      "your-ai-team/administration/permissions",
                       "your-ai-team/administration/usage",
                       "your-ai-team/administration/billing"
                     ]
@@ -74,9 +76,7 @@
                     "pages": [
                       "your-ai-team/administration/settings",
                       "your-ai-team/administration/settings/profile",
-                      "your-ai-team/administration/settings/organization",
-                      "your-ai-team/administration/settings/email",
-                      "your-ai-team/administration/settings/permissions"
+                      "your-ai-team/administration/settings/email"
                     ]
                   }
                 ]
@@ -199,6 +199,14 @@
     {
       "source": "/your-ai-team/administration/analytics",
       "destination": "/your-ai-team/administration/usage"
+    },
+    {
+      "source": "/your-ai-team/administration/settings/organization",
+      "destination": "/your-ai-team/administration/organization"
+    },
+    {
+      "source": "/your-ai-team/administration/settings/permissions",
+      "destination": "/your-ai-team/administration/permissions"
     }
   ]
 }
