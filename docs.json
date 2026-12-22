@@ -76,7 +76,8 @@
                     "group": "Settings",
                     "pages": [
                       "your-ai-team/administration/settings",
-                      "your-ai-team/administration/settings/profile"
+                      "your-ai-team/administration/settings/profile",
+                      "your-ai-team/administration/settings/email"
                     ]
                   }
                 ]
@@ -207,10 +208,6 @@
     {
       "source": "/your-ai-team/administration/settings/permissions",
       "destination": "/your-ai-team/administration/permissions"
-    },
-    {
-      "source": "/your-ai-team/administration/settings/email",
-      "destination": "/your-ai-team/administration/email"
     }
   ]
 }
